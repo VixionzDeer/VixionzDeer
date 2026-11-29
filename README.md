@@ -32,7 +32,6 @@
  
   
   ⋆⑅♪⸝⸝ I have freaky/adult humor.
-                                       My employers are weirdos. ⋆⑅♪⸝⸝
                                        
 -----
 

@@ -28,12 +28,12 @@
 
  ⋆⑅♪⸝⸝ I do not take hints, please tell me if your uncomfortable.
 
-  
-                           ⑅♪⸝⸝ I do NOT ship. (Unless friend!) and find shipping with strangers weird.
+                                    I do not support shipping myself with strangers, only friends.⋆⑅♪⸝⸝
  
   
   ⋆⑅♪⸝⸝ I have freaky/adult humor.
-
+                                       My employers are weirdos. ⋆⑅♪⸝⸝
+                                       
 -----
 
   ⋆⑅♪⸝⸝ OTHER INFORMATION   ⋆⑅♪⸝⸝

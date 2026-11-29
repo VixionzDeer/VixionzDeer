@@ -29,7 +29,7 @@
  ⋆⑅♪⸝⸝ I do not take hints, please tell me if your uncomfortable.
 
   
-  ⑅♪⸝⸝ I do NOT ship. (Unless friend!)
+                           ⑅♪⸝⸝ I do NOT ship. (Unless friend!) and find shipping with strangers weird.
  
   
   ⋆⑅♪⸝⸝ I have freaky/adult humor.
